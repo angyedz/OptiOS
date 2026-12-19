@@ -1,0 +1,28 @@
+{
+  "tag": "android-15.0.0_r36",
+  "api": 35,
+  "manifest": {
+    "project": "platform/manifest",
+    "commit": "a0601d2912a6cedcaf97e1372173f8704a2715b0",
+    "file": "default.xml",
+    "sha256": "58aee921fa2aa15b97c3de8e1a06fa582da798973803a3da4c8af596a984719b"
+  },
+  "goldfish": {
+    "project": "device/generic/goldfish",
+    "commit": "d9d060482a6d8a0f572ba5a931ca13d58935291a",
+    "files": {
+      "64bitonly/product/sdk_phone64_x86_64.mk": "aea92b48de95695d2f40517cb858c19901b207a9cf3d35189bbc779dafca02cc",
+      "board/emu64x/BoardConfig.mk": "265b3de40e6c057622cee3d38c78c619c90cfe69e84dbdefecdc67720979029b",
+      "board/emu64x/details.mk": "90ee9d9a39ee2420065f7adec2d2165fb60470d52ff7bd668ce80c163f75db55",
+      "product/generic.mk": "a02fe1548221c5ef235723078d08277bd2ca668d399d5b8fd7b6db86947a11ee",
+      "product/handheld.mk": "5a51c13667d72c4ea7f959fa19016ae8591abc339a4bb5406b489ec09e65619d",
+      "board/BoardConfigCommon.mk": "8aa46b4139c5e836a7e38b4207d57b562dce53ab899f2d199c7f31a566f31f23"
+    }
+  },
+  "build": {
+    "project": "platform/build",
+    "path": "build/make/envsetup.sh",
+    "commit": "d9611a86f6614b2d8b0367f81a825858dfd2207f",
+    "sha256": "417fb001665b4725a182e85f97a114c7d30bd06124417b925d23e3d314a5f396"
+  }
+}

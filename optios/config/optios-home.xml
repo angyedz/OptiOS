@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Parsed by Android 15 Settings.readDefaultPreferredActivitiesLPw, not an app manifest. -->
+<preferred-activities>
+    <item name="org.optimulator.optios/.HomeActivity">
+        <filter>
+            <action name="android.intent.action.MAIN"/>
+            <cat name="android.intent.category.HOME"/>
+            <cat name="android.intent.category.DEFAULT"/>
+        </filter>
+    </item>
+</preferred-activities>

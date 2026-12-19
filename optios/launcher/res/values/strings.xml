@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Opti Launcher</string>
+    <string name="brand">OptiOS</string>
+    <string name="subtitle">OPTIMULATOR  /  HOME</string>
+    <string name="library">Apps</string><string name="settings">Settings</string>
+    <string name="search_hint">Search apps</string><string name="all_apps">All apps</string>
+    <string name="games">Games</string><string name="pinned">Pinned</string>
+    <string name="app_kind">App</string><string name="game_kind">Game</string><string name="pinned_kind">Pinned</string>
+    <string name="loading">Finding apps…</string><string name="no_match">No matching apps</string>
+    <string name="no_apps">No launcher apps found</string>
+    <string name="no_games">No apps marked as games</string><string name="no_pins">No pinned apps yet</string>
+    <string name="empty_hint">Try another search or switch to All apps.</string>
+    <string name="games_hint">Games appear here when their developers identify them as games.</string>
+    <string name="pin_hint">Hold an app and choose Pin app.</string>
+    <string name="apps_hint">An installed app with a launcher entry will show up here.</string>
+    <string name="load_error">Couldn’t read installed apps</string>
+    <string name="retry">Retry</string>
+    <string name="pin_action">Pin app</string><string name="unpin_action">Unpin app</string>
+    <string name="pin_done">%1$s pinned</string><string name="unpin_done">%1$s unpinned</string>
+    <string name="open_failed">This app is no longer available.</string>
+    <string name="settings_failed">Android Settings is unavailable.</string>
+    <string name="count">%1$d visible</string>
+
+    <string name="android_settings">Android Settings</string>
+    <string name="home_settings">Choose default home app</string>
+    <string name="app_info_action">App info</string>
+    <string name="pinned_description">%1$s, pinned</string>
+    <plurals name="count_apps"><item quantity="one">%d app</item><item quantity="other">%d apps</item></plurals>
+    <string name="app_actions">Actions for %1$s</string>
+    <string name="clear_search">Clear search</string>
+    <string name="pin_specific">Pin %1$s</string>
+    <string name="unpin_specific">Unpin %1$s</string>
+    <string name="show_system_apps">Show preinstalled apps</string>
+</resources>

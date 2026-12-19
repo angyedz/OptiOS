@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Opti Launcher</string>
+    <string name="brand">OptiOS</string><string name="subtitle">OPTIMULATOR  /  HOME</string>
+    <string name="library">Приложения</string><string name="settings">Настройки</string>
+    <string name="search_hint">Поиск приложений</string><string name="all_apps">Все</string>
+    <string name="games">Игры</string><string name="pinned">Закреплённые</string>
+    <string name="app_kind">Приложение</string><string name="game_kind">Игра</string><string name="pinned_kind">Закреплено</string>
+    <string name="loading">Ищем приложения…</string><string name="no_match">Ничего не найдено</string>
+    <string name="no_apps">Пока нет приложений</string>
+    <string name="no_games">Пока нет игр</string><string name="no_pins">Пока ничего не закреплено</string>
+    <string name="empty_hint">Попробуй другой запрос или открой вкладку «Все».</string>
+    <string name="games_hint">Сюда попадают приложения, которые разработчики пометили как игры.</string>
+    <string name="pin_hint">Удерживай значок и выбери «Закрепить приложение».</string>
+    <string name="apps_hint">Здесь появятся установленные приложения со значком запуска.</string>
+    <string name="load_error">Не удалось прочитать список приложений</string><string name="retry">Повторить</string>
+    <string name="pin_action">Закрепить приложение</string><string name="unpin_action">Открепить приложение</string>
+    <string name="pin_done">%1$s: закреплено</string><string name="unpin_done">%1$s: откреплено</string>
+    <string name="open_failed">Приложение больше недоступно.</string>
+    <string name="settings_failed">Не удалось открыть настройки Android.</string>
+    <string name="count">На экране: %1$d</string>
+    <string name="android_settings">Настройки Android</string>
+    <string name="home_settings">Выбрать домашний экран</string>
+    <string name="app_info_action">О приложении</string>
+    <string name="pinned_description">%1$s, закреплено</string>
+    <plurals name="count_apps"><item quantity="one">%d приложение</item><item quantity="few">%d приложения</item><item quantity="many">%d приложений</item><item quantity="other">%d приложения</item></plurals>
+    <string name="app_actions">Действия: %1$s</string>
+    <string name="clear_search">Очистить поиск</string>
+    <string name="pin_specific">Закрепить %1$s</string>
+    <string name="unpin_specific">Открепить %1$s</string>
+    <string name="show_system_apps">Показать предустановленные приложения</string>
+</resources>

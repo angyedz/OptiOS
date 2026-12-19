@@ -1,0 +1,20 @@
+name: Check OptiOS source
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check build script and source tests
+        run: |
+          bash -n optios/release/build-cf.sh
+          python3 -IB -m unittest discover -s optios/release -p 'test_cf_builder.py'

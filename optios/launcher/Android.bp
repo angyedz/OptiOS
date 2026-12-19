@@ -1,0 +1,17 @@
+// Build the same manifest, resources and Java implementation from a pinned AOSP tree.
+// Not a privileged app; no platform certificate, privileged permissions or system UID.
+android_app {
+    name: "OptiLauncher",
+    manifest: "AndroidManifest.xml",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    sdk_version: "current",
+    min_sdk_version: "26",
+    target_sdk_version: "35",
+    product_specific: true,
+    // Build-time only, for the OptiOS product containing this module. Exclude
+    // standalone consumer front ends, not Telecom/TeleService or any provider.
+    // Does not affect sideloading this launcher on an SDK/Play image.
+    overrides: ["Dialer", "messaging", "Calendar", "Contacts", "DeskClock", "Music", "Gallery2", "QuickSearchBox"],
+    optimize: { enabled: false },
+}

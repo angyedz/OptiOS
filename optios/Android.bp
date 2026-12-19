@@ -1,0 +1,8 @@
+// The standard package-manager default for fresh users; not a persistent device policy.
+prebuilt_etc {
+    name: "OptiLauncherPreference",
+    src: "config/optios-home.xml",
+    filename: "optios-home.xml",
+    sub_dir: "preferred-apps",
+    product_specific: true,
+}

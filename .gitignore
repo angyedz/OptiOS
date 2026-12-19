@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.priv/
+.opt*/
+optios/out/
+*.img
+*.img.zst
+*.qcow2
+*.apk
+*.key
+*.pem
+*.p12
+*.jks
+*.tar
+*.tar.gz
+*.zip
